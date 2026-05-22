@@ -1,0 +1,15 @@
+@charset "utf-8";
+.fondobody {
+    background-color: #000000;
+    background-image: url(../imagenes/fondotodo.jpeg);
+    background-position: center center;
+    background-size: contain;
+    background-clip: content-box;
+}
+.fondonavbar {
+    background-color: #000000;
+}
+.py-6 {
+}
+.m1 {
+}
